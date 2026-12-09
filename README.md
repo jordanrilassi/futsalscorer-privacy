@@ -1,13 +1,7 @@
-# FutsalScorer — Politique de confidentialité
+# FutsalScorer — ancienne adresse
 
-Ce dépôt public héberge la politique de confidentialité et la page
-d'assistance de l'application **FutsalScorer** (iPhone et Apple Watch),
-demandées par App Store Connect.
+Les pages de l'application **FutsalScorer** sont désormais sur le site de
+Rilassi Development. Ce dépôt ne fait plus que rediriger les anciens liens :
 
-Pages en ligne :
-- Politique de confidentialité : <https://jordanrilassi.github.io/futsalscorer-privacy/>
-- Assistance : <https://jordanrilassi.github.io/futsalscorer-privacy/support.html>
-
-Les sources de ces pages sont dans `docs/` du dépôt de l'application.
-
-Le code source de l'application n'est pas hébergé ici.
+- Politique de confidentialité : <https://rilassi-development.fr/futsalscorer/confidentialite.html>
+- Assistance : <https://rilassi-development.fr/futsalscorer/assistance.html>
